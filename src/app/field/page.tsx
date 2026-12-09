@@ -7,9 +7,9 @@ import { Path } from "../components/Path";
 
 export default function Field() {
   const [obstacles] = useState([
-    { x: 200, y: 300 },
-    { x: 400, y: 200 },
-    { x: 600, y: 400 },
+    { x: 200, y: 300, objDimensions: { width: 40, height: 40 } },
+    { x: 400, y: 200, objDimensions: { width: 40, height: 40 } },
+    { x: 600, y: 400, objDimensions: { width: 40, height: 40 } },
   ]);
 
   return (
@@ -26,7 +26,7 @@ export default function Field() {
           ))}
 
           {/* Add a robot */}
-          <FieldObject x={50} y={50}>
+          <FieldObject x={50} y={50} objDimensions={{ width: 150, height: 100 }}>
             <Robot
               width={150}
               height={100}
